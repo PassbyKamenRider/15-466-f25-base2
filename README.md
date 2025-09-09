@@ -1,15 +1,20 @@
-# (TODO: your game's title)
+# Run Cat Run
 
-Author: (TODO: your name)
+Author: Yifan Jiang (yifanj3)
 
-Design: (TODO: In two sentences or fewer, describe what is new and interesting about your game.)
+## Design:
+Run Cat Run is an endless runner game inspired by Temple Run, where the player must dodge incoming obstacles. To make it unique I added Helldivers-style command inputs: players can call down strikes to destroy balls and cardboard boxes, while they must jump to avoid LEGO bricks.
 
-Screen Shot:
+## Screen Shot:
 
 ![Screen Shot](screenshot.png)
 
-How To Play:
+## How To Play:
 
-(TODO: describe the controls and (if needed) goals/strategy.)
+- LEGO Brick: Press Space to leap over LEGO bricks.
+
+- Destroy Balls: Enter the command ↑ → ↓ ↓ ↓.
+
+- Destroy Cardboard Boxes: Enter the command ↓ ← → ↑ ↓.
 
 This game was built with [NEST](NEST.md).
